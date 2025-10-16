@@ -6,10 +6,7 @@ import jpype
 
 
 def fun():
-    print("dsadadasdx")
-
-    # Instantiate a Project object
-    print(tsk.__version__)
+    
     prj = tsk.Project()
     # Add task to the project
     task1 = prj.root_task.children.add("Task 1")
